@@ -1,11 +1,11 @@
 {
   "source": "Citation Monitoring",
   "spreadsheetId": "121UYJVxFOki-djRQN4pq-9fNtEMMfvVi--eWBNClNx0",
-  "totalCitations": 4649,
-  "overallEstimatedFines": 2308100.0,
+  "totalCitations": 4673,
+  "overallEstimatedFines": 2320100.0,
   "currency": "PHP",
-  "sheetCount": 67,
-  "populatedSheetCount": 59,
-  "monitoringBlockCount": 149,
-  "calculatedAt": "2026-10-20T01:35:05.017793Z"
+  "sheetCount": 68,
+  "populatedSheetCount": 60,
+  "monitoringBlockCount": 151,
+  "calculatedAt": "2026-12-08T01:00:16.132236Z"
 }
